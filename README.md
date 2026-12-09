@@ -18,7 +18,7 @@ See the [setup guide](SETUP.md) for requirements and instructions to enable PS3M
 
 ## Blackrock and hellomike05
 
-Project Ghostlink is built from a heavily modified version of the [Blackrock PS3 source](blackrock-builds/2026-10-26/README.md). **hellomike05 created Blackrock and deserves explicit credit for the code that formed the base of Ghostlink.** Ghostlink wouldn't exist without his work.
+Project Ghostlink is built from a heavily modified version of the Blackrock PS3 source. **hellomike05 created Blackrock and deserves explicit credit for the code that formed the base of Ghostlink.** Ghostlink wouldn't exist without his work.
 
 Some features still need more testing or mapping and are marked in the app. If you encounter a problem, please open an issue.
 
