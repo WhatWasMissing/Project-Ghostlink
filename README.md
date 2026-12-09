@@ -28,7 +28,7 @@ If you need help with Ghostlink or have a question, message me on Discord at `no
 
 ## Disclaimer
 
-Ghostlink reads and writes PS3 process memory. Using it in Destiny Legacy may result in a ban. Use at your own risk.
+Before going online with CFW or HEN, make sure you understand the risk of a ban and what precautions to take.
 
 AI Disclaimer: AI was used in the creation of this project.
 
