@@ -12,18 +12,9 @@ Project Ghostlink is a real-time memory (RTM) tool for PS3 Destiny 1, via [PS3MA
 - **Teleport** — Save locations and return to them later.
 - **Item Catalog** — Search gear by perk or sight and filter by type, rarity, or era.
 
-## Requirements
+## Setup
 
-- Grab the latest build from the [Releases](../../releases) page.
-- A PS3 running **[webMAN MOD](https://github.com/aldostools/webMAN-MOD)** (CFW or HEN).
-- **PS3MAPI** enabled in webMAN MOD's settings.
-
-## Enabling PS3MAPI
-
-1. Install [webMAN MOD](https://github.com/aldostools/webMAN-MOD) on your PS3 running CFW or HEN, if needed.
-2. From the XMB, go to webMAN's settings.
-3. Enable **PS3MAPI**.
-4. Note your PS3's IP address. You'll enter it into the app.
+See the [setup guide](SETUP.md) for requirements and instructions to enable PS3MAPI.
 
 ## Blackrock and hellomike05
 
