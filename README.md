@@ -1,7 +1,7 @@
 [![Total release downloads](https://img.shields.io/github/downloads/WhatWasMissing/Protect-Ghostlink/total?label=Total%20downloads)](https://github.com/WhatWasMissing/Protect-Ghostlink/releases)
 [![Latest release downloads](https://img.shields.io/github/downloads/WhatWasMissing/Protect-Ghostlink/latest/total?label=Latest%20release)](https://github.com/WhatWasMissing/Protect-Ghostlink/releases/latest)
 
-Project Ghostlink is a real-time memory (RTM) tool for PS3, via [PS3MAPI](https://github.com/aldostools/webMAN-MOD).
+Project Ghostlink is a real-time memory (RTM) tool for PS3 Destiny 1, via [PS3MAPI](https://github.com/aldostools/webMAN-MOD).
 
 ## Requirements
 
