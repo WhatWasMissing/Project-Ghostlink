@@ -34,8 +34,8 @@ AI Disclaimer: AI was used in the creation of this project.
 
 - **WhatWasMissing** (in-game name `high-scent05`)
 - **hellomike05** created Blackrock and wrote the source Ghostlink was built from.
-- **[KiPOD](https://github.com/kipod8)** contributed features used in Ghostlink.
 - **[Soul](https://github.com/PappaSoul)** provided major help implementing features.
+- **[KiPOD](https://github.com/kipod8)** contributed features used in Ghostlink.
 
 ## Known issues
 
