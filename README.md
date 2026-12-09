@@ -5,12 +5,12 @@ Project Ghostlink is a real-time memory (RTM) tool for PS3 Destiny 1, via [PS3MA
 
 ## Main features
 
-- **Character Editor** — Swap weapons and armor or edit perks and appearance.
-- **Simple Mods** — Toggle options like unlimited ammo and third-person view.
-- **Activity Loader** — Select and launch mapped Destiny activities.
-- **Loot Drops** — Trigger mapped weapon and armor drops.
-- **Teleport** — Save locations and return to them later.
-- **Item Catalog** — Search gear by perk or sight and filter by type, rarity, or era.
+- **Character Editor**. Swap weapons and armor or edit perks and appearance.
+- **Simple Mods**. Toggle options like unlimited ammo and third-person view.
+- **Activity Loader**. Select and launch mapped Destiny activities.
+- **Loot Drops**. Trigger mapped weapon and armor drops.
+- **Teleport**. Save locations and return to them later.
+- **Item Catalog**. Search gear by perk or sight and filter by type, rarity, or era.
 
 ## Setup
 
@@ -35,9 +35,9 @@ AI Disclaimer: AI was used in the creation of this project.
 ## Credits
 
 - **WhatWasMissing** (in-game name `high-scent05`)
-- **hellomike05** — Blackrock creator and author of the source Ghostlink was built from
-- **[KiPOD](https://github.com/kipod8)** — features used in Ghostlink
-- **[Soul](https://github.com/PappaSoul)** — major help with feature implementation
+- **hellomike05** created Blackrock and wrote the source Ghostlink was built from.
+- **[KiPOD](https://github.com/kipod8)** contributed features used in Ghostlink.
+- **[Soul](https://github.com/PappaSoul)** provided major help implementing features.
 
 ## Known issues
 
