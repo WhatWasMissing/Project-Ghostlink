@@ -3,6 +3,15 @@
 
 Project Ghostlink is a real-time memory (RTM) tool for PS3 Destiny 1, via [PS3MAPI](https://github.com/aldostools/webMAN-MOD).
 
+## Main features
+
+- **Character Editor** — Swap weapons and armor or edit perks and appearance.
+- **Simple Mods** — Toggle options like unlimited ammo and third-person view.
+- **Activity Loader** — Select and launch mapped Destiny activities.
+- **Loot Drops** — Trigger mapped weapon and armor drops.
+- **Teleport** — Save locations and return to them later.
+- **Item Catalog** — Search gear by perk or sight and filter by type, rarity, or era.
+
 ## Requirements
 
 - Grab the latest build from the [Releases](../../releases) page.
@@ -28,7 +37,7 @@ If you need help with Ghostlink or have a question, message me on Discord at `no
 
 ## Disclaimer
 
-This tool directly reads and writes PS3 process memory. Use at your own risk. I am almost certain that Destiny legacy will never ban you, but the chance is non zero. If you do not understand how to protect yourself when playing on a modded console invest some time into learning what you're doing.
+Ghostlink reads and writes PS3 process memory. Using it in Destiny Legacy may result in a ban. Use at your own risk.
 
 AI Disclaimer: AI was used in the creation of this project.
 
