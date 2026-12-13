@@ -34,14 +34,14 @@ If Home reports **reconnecting**, **recovering**, or **waiting for Orbit**, foll
 
 ## Use the main features
 
-- **Character Editor:** choose the character slot and item, adjust the available item, perk, or appearance options, then select **Apply**. Ghostlink shows progress beside the action. If an edit fails, check the status and retry when the connection is stable.
-- **Simple Mods:** open the page and toggle the mod you want. Confirm that the game state meets any instructions shown for that control.
-- **Activity Loader:** select a mapped activity and follow the on-screen prompts. Some activity actions wait for Orbit before continuing.
-- **Loot Drops:** choose a mapped drop and select **Call**. In the current release, a repeating call runs once per second and stops if a call fails.
-- **Teleport:** refresh the live position, save a location, and select it when you want to return. Use **Return to Last Known Location** to go back to the most recent location.
-- **Item Catalog:** search by item, perk, or sight, then narrow the results with the weapon or armor type, rarity, and era filters.
+- **Character Editor:** choose gear, adjust its options, and select **Apply**.
+- **Simple Mods:** toggle the mod you want.
+- **Activity Loader:** choose an activity and follow the prompts.
+- **Loot Drops:** choose a drop and select **Call**.
+- **Teleport:** save a location or return to the last known location.
+- **Item Catalog:** search for gear and filter the results.
 
-The **Advanced** workspace is hidden by default in the current release. Show it from **Settings** if you need those controls.
+Some actions require a specific game state, such as Orbit. The **Advanced** workspace is hidden by default; enable it in **Settings** if needed.
 
 ## Diagnose connection problems
 
