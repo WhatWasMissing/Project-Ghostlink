@@ -14,7 +14,7 @@ Project Ghostlink is a real-time memory (RTM) tool for PS3 Destiny 1, via [PS3MA
 
 ## Setup
 
-See the [setup guide](SETUP.md) for requirements and instructions to enable PS3MAPI.
+See the [setup guide](SETUP.md) for requirements, PS3MAPI setup, first connection, and a walkthrough of Ghostlink's main features.
 
 ## Blackrock and hellomike05
 
