@@ -5,7 +5,7 @@ Project Ghostlink is a real-time memory (RTM) tool for PS3 Destiny 1, via [PS3MA
 
 ## Main features
 
-- **Character Editor**. Swap weapons and armor or edit perks and appearance.
+- **Character Editor**. Swap to unowned weapons and armor or edit perks and appearance.
 - **Simple Mods**. Toggle options like unlimited ammo and third-person view.
 - **Activity Loader**. Select and launch mapped Destiny activities.
 - **Loot Drops**. Trigger mapped weapon and armor drops.
