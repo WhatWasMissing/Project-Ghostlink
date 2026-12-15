@@ -30,6 +30,8 @@ This guide follows the current Windows x64 release. It covers PS3MAPI setup, con
 4. Select **Connect** (or press Enter in the address field).
 5. Wait for Home to report a connected state and finish any connection or executor setup before opening a feature. Ghostlink finds Destiny's process through PS3MAPI after the game is running.
 
+Use the retail or Debug `EBOOT.BIN` when connecting with Ghostlink. An edited EBOOT may be refused and prevent the connection.
+
 If Home reports **reconnecting**, **recovering**, or **waiting for Orbit**, follow the status message and wait for the operation to settle. Some actions require Destiny to be in Orbit. Avoid repeating a memory action while Ghostlink reports that the console is temporarily unavailable; its result may be stale or uncertain.
 
 ## Use the main features
